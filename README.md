@@ -16,9 +16,9 @@ Check the Pages deployment after merging, then open the live page and the CV dow
 ## Design assets
 
 - The site serves Geist locally under the [SIL Open Font License](assets/fonts/OFL.txt).
-- The homepage illustrations are schematic. The Research page pairs existing paper figures, with links to the publication and credit in each card.
+- The homepage and Research use figures from the research manuscripts. The cybersecurity panels are figures 1 and 8 from the CIRP STC-O keynote draft.
 - Organization marks identify affiliations. The University, NTU, COEP, and SME marks come from their respective websites. The original site supplied the TEES, Crider Foods, American Airlines, MIT, and LinkedIn artwork. The other profile marks come from [Simple Icons](https://simpleicons.org/). The Athletics and INFORMS marks come from Wikimedia Commons.
 - `assets/theme-init.js` applies the saved theme before the page renders. `assets/site.js` handles the theme controls, research navigation, and publication search.
 
-- The collaborator graph reads its data from the paper lists in `side-quests.html`. Add or change a collaboration by editing those lists. Keep a research area to six people or fewer so its labels fit.
-- `visitors.html` embeds the existing Flag Counter map for counter `btuv`. The map loads from Flag Counter when that page is opened.
+- The collaborator graph reads its data from the paper lists in `side-quests.html`. Add or change a collaboration by editing those lists. The graph displays six people at a time and the directory links to every included record.
+- `visitors.html` embeds the existing Flag Counter map for counter `dHyB`. A compact version loads from the footer on other pages.

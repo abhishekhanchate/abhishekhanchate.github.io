@@ -18,8 +18,8 @@ function darkModeIsActive() {
 function updateThemeButton() {
   const dark = darkModeIsActive();
   themeButton.setAttribute("aria-pressed", String(dark));
-  themeButton.querySelector(".theme-icon").textContent = dark ? "☀" : "☾";
-  document.querySelector('meta[name="theme-color"]').content = dark ? "#121c2e" : "#f5f8fb";
+  themeButton.querySelector(".theme-icon").textContent = dark ? "☼" : "☾";
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#1e1b27" : "#fbf8fe";
 }
 
 themeButton.hidden = false;
@@ -106,3 +106,22 @@ if (researchNav) {
   addEventListener("resize", scheduleTopicUpdate);
   scheduleTopicUpdate();
 }
+
+const ambientInput = matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)");
+let pointerFrame = 0;
+function resetAmbientPointer() {
+  root.style.removeProperty("--ambient-x");
+  root.style.removeProperty("--ambient-y");
+}
+addEventListener("pointermove", event => {
+  if (!ambientInput.matches || root.dataset.ambient !== "on") return;
+  cancelAnimationFrame(pointerFrame);
+  pointerFrame = requestAnimationFrame(() => {
+    if (root.dataset.ambient !== "on") return;
+    root.style.setProperty("--ambient-x", ((event.clientX / innerWidth - 0.5) * 26).toFixed(1) + "px");
+    root.style.setProperty("--ambient-y", ((event.clientY / innerHeight - 0.5) * 20).toFixed(1) + "px");
+  });
+}, { passive: true });
+document.body.addEventListener("pointerleave", resetAmbientPointer);
+ambientInput.addEventListener("change", resetAmbientPointer);
+ambientButton.addEventListener("click", resetAmbientPointer);
