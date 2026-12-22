@@ -13,8 +13,10 @@
   <meta property="og:image" content="https://abhishekhanchate.github.io/assets/headshot.png">
   <meta property="og:image:alt" content="Portrait of Abhi Hanchate">
   <meta name="twitter:card" content="summary">
-  <meta name="theme-color" content="#f8f5ef">
-  <link rel="stylesheet" href="/assets/css/custom.css?v=20261222">
+  <meta name="theme-color" content="#f5f8fb">
+  <script src="/assets/theme-init.js?v=20261222b"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css?v=20261222b">
+  <script defer src="/assets/site.js?v=20261222b"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -29,8 +31,9 @@
       <a href="/experience.html">Experience</a>
       <a href="/teaching.html">Teaching</a>
       <a href="/honors.html">Honors &amp; service</a>
-      <a href="/cv.html" aria-current="page">CV</a>
+      <a href="/assets/Abhishek_Hanchate_CV.pdf" aria-label="CV (PDF)">CV</a>
       </nav>
+      <button type="button" class="theme-button" data-theme-toggle aria-pressed="false" hidden><span class="theme-icon" aria-hidden="true">☾</span>Dark mode</button>
     </div>
   </header>
   <main id="main" class="page wrap">
@@ -54,7 +57,10 @@
   <footer class="site-footer">
     <div class="footer-inner wrap">
       <p>Abhishek “Abhi” Hanchate · College Station, Texas</p>
-      <a href="mailto:abhishek.hanchate@tamu.edu">Email Abhi</a>
+      <div class="footer-controls">
+        <button type="button" class="ambient-button" data-ambient-toggle hidden>Pause background color</button>
+        <a href="mailto:abhishek.hanchate@tamu.edu">Email Abhi</a>
+      </div>
     </div>
   </footer>
 </body>

@@ -13,8 +13,10 @@
   <meta property="og:image" content="https://abhishekhanchate.github.io/assets/headshot.png">
   <meta property="og:image:alt" content="Portrait of Abhi Hanchate">
   <meta name="twitter:card" content="summary">
-  <meta name="theme-color" content="#f8f5ef">
-  <link rel="stylesheet" href="/assets/css/custom.css?v=20261222">
+  <meta name="theme-color" content="#f5f8fb">
+  <script src="/assets/theme-init.js?v=20261222b"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css?v=20261222b">
+  <script defer src="/assets/site.js?v=20261222b"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -29,8 +31,9 @@
       <a href="/experience.html" aria-current="page">Experience</a>
       <a href="/teaching.html">Teaching</a>
       <a href="/honors.html">Honors &amp; service</a>
-      <a href="/cv.html">CV</a>
+      <a href="/assets/Abhishek_Hanchate_CV.pdf" aria-label="CV (PDF)">CV</a>
       </nav>
+      <button type="button" class="theme-button" data-theme-toggle aria-pressed="false" hidden><span class="theme-icon" aria-hidden="true">☾</span>Dark mode</button>
     </div>
   </header>
   <main id="main" class="page wrap">
@@ -42,23 +45,51 @@
 <section class="page-section" id="research-roles" aria-labelledby="research-roles-heading">
 <h2 id="research-roles-heading">Research and deployment</h2>
 <ul class="entries">
-<li class="entry"><span class="entry-date">2021–present</span><div><h3 class="logoline"><img src="/assets/logos/tees.png" width="38" height="34" alt="" loading="lazy">Graduate Researcher · Texas A&amp;M Engineering Experiment Station</h3><p>Developed methods and testbeds for controller integrity, digital twin validation, physics-guided machine learning, and multimodal manufacturing sensing. Contributed to SIM-Hub and sensing workflows across TEES and CESMII testbeds.</p></div></li>
-<li class="entry"><span class="entry-date">2023–present</span><div><h3 class="logoline"><img src="/assets/logos/crider.png" width="38" height="34" alt="" loading="lazy">Research Associate · Crider Foods</h3><p>Integrated industrial machine vision, sensor pipelines, and applied machine learning in high-speed can-seaming. Worked on operator-facing quality monitoring, anomaly detection, and downtime prognostics.</p></div></li>
+<li class="entry has-logo">
+  <span class="org-logo"><img src="/assets/logos/tees.png" loading="lazy" decoding="async" alt=""></span>
+  <span class="entry-date">2021–present</span>
+  <div class="org-copy"><h3>Graduate Researcher · Texas A&amp;M Engineering Experiment Station</h3><p>Developed methods and testbeds for controller integrity, digital twin validation, physics-guided machine learning, and multimodal manufacturing sensing. Contributed to SIM-Hub and sensing workflows across TEES and CESMII testbeds.</p></div>
+</li>
+<li class="entry has-logo">
+  <span class="org-logo"><img src="/assets/logos/crider.png" loading="lazy" decoding="async" alt=""></span>
+  <span class="entry-date">2023–present</span>
+  <div class="org-copy"><h3>Research Associate · Crider Foods</h3><p>Integrated industrial machine vision, sensor pipelines, and applied machine learning in high-speed can-seaming. Worked on operator-facing quality monitoring, anomaly detection, and downtime prognostics.</p></div>
+</li>
 </ul>
 </section>
 <section class="page-section" id="industry-roles" aria-labelledby="industry-roles-heading">
 <h2 id="industry-roles-heading">Industry and entrepreneurship</h2>
 <ul class="entries">
-<li class="entry"><span class="entry-date">2023–present</span><div><h3>Founder · AlignAI</h3><p>Developed FusionPro to synchronize, align, and fuse industrial sensor streams. Received NSF I-Corps site support for customer discovery and commercialization.</p></div></li>
-<li class="entry"><span class="entry-date">Sep–Dec 2024</span><div><h3 class="logoline"><img src="/assets/logos/aa.png" width="38" height="34" alt="" loading="lazy">Data Scientist Intern · American Airlines</h3><p>Developed a personalization and loyalty segmentation workflow for the AAdvantage program using transactional, behavioral, and text-derived features. Built Python and SQL pipelines and evaluated recommendation approaches.</p></div></li>
-<li class="entry"><span class="entry-date">Jul–Dec 2020</span><div><h3>Data Scientist · Texas A&amp;M Aggies Football</h3><p>Developed an athlete-performance analytics application and dashboards that combined GPS, sleep, and biomechanics data for coaching and workload assessment.</p></div></li>
+<li class="entry has-logo">
+  <span class="org-logo wordmark" aria-hidden="true"><span>Align<span class="brand-accent">AI</span></span></span>
+  <span class="entry-date">2023–present</span>
+  <div class="org-copy"><h3>Founder · AlignAI</h3><p>Developed FusionPro to synchronize, align, and fuse industrial sensor streams. Received NSF I-Corps site support for customer discovery and commercialization.</p></div>
+</li>
+<li class="entry has-logo">
+  <span class="org-logo"><img src="/assets/logos/aa.png" loading="lazy" decoding="async" alt=""></span>
+  <span class="entry-date">Sep–Dec 2024</span>
+  <div class="org-copy"><h3>Data Scientist Intern · American Airlines</h3><p>Developed a personalization and loyalty segmentation workflow for the AAdvantage program using transactional, behavioral, and text-derived features. Built Python and SQL pipelines and evaluated recommendation approaches.</p></div>
+</li>
+<li class="entry has-logo">
+  <span class="org-logo"><img class="compact-mark" src="/assets/logos/aggies.png" loading="lazy" decoding="async" alt=""></span>
+  <span class="entry-date">Jul–Dec 2020</span>
+  <div class="org-copy"><h3>Data Scientist · Texas A&amp;M Aggies Football</h3><p>Developed an athlete-performance analytics application and dashboards that combined GPS, sleep, and biomechanics data for coaching and workload assessment.</p></div>
+</li>
 </ul>
 </section>
 <section class="page-section" id="education-outreach" aria-labelledby="education-outreach-heading">
 <h2 id="education-outreach-heading">Education and outreach</h2>
 <ul class="entries">
-<li class="entry"><span class="entry-date">Fall 2025</span><div><h3>Instructor · Texas A&amp;M University</h3><p>Taught undergraduate Production Systems Engineering. <a href="/teaching.html#courses">Course and teaching details</a></p></div></li>
-<li class="entry"><span class="entry-date">Summer 2024</span><div><h3 class="logoline"><img src="/assets/logos/mit.png" width="38" height="34" alt="" loading="lazy">Head Mentor, AI &amp; ML · MIT FutureMakers</h3><p>Led four mentors and guided 40 students through hands-on AI and machine learning projects. <a href="/teaching.html#mentoring">Mentoring details</a></p></div></li>
+<li class="entry has-logo">
+  <span class="org-logo"><img class="compact-mark" src="/assets/logos/tamu.png" loading="lazy" decoding="async" alt=""></span>
+  <span class="entry-date">Fall 2025</span>
+  <div class="org-copy"><h3>Instructor · Texas A&amp;M University</h3><p>Taught undergraduate Production Systems Engineering. <a href="/teaching.html#courses">Course and teaching details</a></p></div>
+</li>
+<li class="entry has-logo">
+  <span class="org-logo"><img src="/assets/logos/mit.png" loading="lazy" decoding="async" alt=""></span>
+  <span class="entry-date">Summer 2024</span>
+  <div class="org-copy"><h3>Head Mentor, AI &amp; ML · MIT FutureMakers</h3><p>Led four mentors and guided 40 students through hands-on AI and machine learning projects. <a href="/teaching.html#mentoring">Mentoring details</a></p></div>
+</li>
 </ul>
 </section>
 
@@ -66,7 +97,10 @@
   <footer class="site-footer">
     <div class="footer-inner wrap">
       <p>Abhishek “Abhi” Hanchate · College Station, Texas</p>
-      <a href="mailto:abhishek.hanchate@tamu.edu">Email Abhi</a>
+      <div class="footer-controls">
+        <button type="button" class="ambient-button" data-ambient-toggle hidden>Pause background color</button>
+        <a href="mailto:abhishek.hanchate@tamu.edu">Email Abhi</a>
+      </div>
     </div>
   </footer>
 </body>

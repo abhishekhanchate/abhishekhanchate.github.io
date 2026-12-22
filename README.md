@@ -12,3 +12,10 @@ Run `python3 -m http.server 8000` from the repository root and open [localhost:8
 - If you add a page, include its canonical URL in `sitemap.xml` and add it to the navigation where relevant.
 
 Check the Pages deployment after merging, then open the live page and the CV download.
+
+## Design assets
+
+- The site serves Geist locally under the [SIL Open Font License](assets/fonts/OFL.txt).
+- The illustrations in `assets/research/` summarize the linked publications. Their traces, frames, and surface maps are schematic.
+- Organization marks identify affiliations. The University, NTU, COEP, and SME marks come from their respective websites. The original site supplied the TEES, Crider Foods, American Airlines, MIT, and LinkedIn artwork. The other profile marks come from [Simple Icons](https://simpleicons.org/). The Athletics and INFORMS marks come from Wikimedia Commons.
+- `assets/theme-init.js` applies the saved theme before the page renders. `assets/site.js` handles the theme controls, research navigation, and publication search.
