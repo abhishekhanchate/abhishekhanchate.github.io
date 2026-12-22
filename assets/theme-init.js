@@ -2,7 +2,7 @@
   try {
     const theme = localStorage.getItem("abhi-theme");
     if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
-    if (localStorage.getItem("abhi-ambient") !== "off") document.documentElement.dataset.ambient = "on";
+    document.documentElement.dataset.ambient = localStorage.getItem("abhi-ambient") === "off" ? "off" : "on";
   } catch {
     document.documentElement.dataset.ambient = "on";
   }

@@ -14,9 +14,9 @@
   <meta property="og:image:alt" content="Portrait of Abhi Hanchate">
   <meta name="twitter:card" content="summary">
   <meta name="theme-color" content="#f5f8fb">
-  <script src="/assets/theme-init.js?v=20261222b"></script>
-  <link rel="stylesheet" href="/assets/css/custom.css?v=20261222b">
-  <script defer src="/assets/site.js?v=20261222b"></script>
+  <script src="/assets/theme-init.js?v=20261222c"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css?v=20261222c">
+  <script defer src="/assets/site.js?v=20261222c"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,6 +31,7 @@
       <a href="/experience.html">Experience</a>
       <a href="/teaching.html">Teaching</a>
       <a href="/honors.html">Honors &amp; service</a>
+      <a href="/side-quests.html">Side quests</a>
       <a href="/assets/Abhishek_Hanchate_CV.pdf" aria-label="CV (PDF)">CV</a>
       </nav>
       <button type="button" class="theme-button" data-theme-toggle aria-pressed="false" hidden><span class="theme-icon" aria-hidden="true">☾</span>Dark mode</button>
@@ -48,37 +49,53 @@
 <section class="page-section" id="security" aria-labelledby="security-heading">
 <h2 id="security-heading">Manufacturing cyber-resilience</h2>
 <div class="research-layout">
-  <div class="research-copy"><p>I study how to verify that machine controllers are operating as intended and how to use independent process measurements to support detection and recovery. My doctoral work spans dynamic watermarking for open- and closed-architecture controllers, an instrumented CNC testbed, and ongoing work on physical signatures for motion verification.</p><p>In <a href="/publications.html#dynamark">DynaMark</a>, we use reinforcement learning to adapt controller watermarking to operational conditions and balance detection performance with actuation cost. Our <a href="/publications.html#controller-taxonomy">controller taxonomy</a> organizes manufacturing cybersecurity concerns around the controller and its interfaces.</p></div>
-  <figure class="research-figure">
-  <img src="/assets/research/dynamark.webp" width="1200" height="600" loading="lazy" decoding="async" alt="DynaMark schematic: an adaptive watermark is applied to a controller and the measured response is checked. Detection feedback informs subsequent watermarking.">
-  <figcaption><span>DynaMark · Method schematic</span><a href="/publications.html#dynamark">Publication details</a><a href="/assets/research/dynamark.webp">View full diagram</a></figcaption>
+  <div class="research-copy"><p>A machine controller reports its position, and an independent sensor can tell us whether that report agrees with the motion we observe. I study how to use that comparison to verify machine behavior and support recovery when something goes wrong.</p><p>In <a href="/publications.html#dynamark">DynaMark</a>, we ask when it is worth adding a small diagnostic signal to the controller. A learned policy adjusts the signal to balance detection with the cost of applying it. Our <a href="/publications.html#controller-taxonomy">controller taxonomy</a> organizes manufacturing cybersecurity concerns around the controller and its interfaces.</p></div>
+  <figure class="research-figure paper-abstract">
+  <h3>DynaMark</h3>
+  <div class="abstract-panels">
+    <a class="paper-panel" href="/assets/research/dynamark-architecture.webp"><span>Controller and adaptive watermark</span><img src="/assets/research/dynamark-architecture.webp" alt="Framework diagram showing the machine tool, watermark generator, detector, and reinforcement-learning agent." width="1031" height="385" loading="lazy" decoding="async"><span class="panel-zoom" aria-hidden="true">↗</span></a>
+    <a class="paper-panel" href="/assets/research/dynamark-benchmark.webp"><span>Detection and operating cost</span><img src="/assets/research/dynamark-benchmark.webp" alt="Benchmark panels comparing operating energy, control performance, detection delay, and sensitivity." width="1150" height="271" loading="lazy" decoding="async"><span class="panel-zoom" aria-hidden="true">↗</span></a>
+  </div>
+  <figcaption><span>Aftabi, Hanchate, Bukkapatnam, and Li · Figs. 2 and 5 · © 2026 IEEE</span><a href="https://doi.org/10.1109/TASE.2026.3715642">Source paper</a></figcaption>
 </figure>
 </div>
 </section>
 <section class="page-section" id="machine-learning" aria-labelledby="machine-learning-heading">
 <h2 id="machine-learning-heading">Physics-guided machine learning</h2>
 <div class="research-layout">
-  <div class="research-copy"><p>In joint work with Lawrence Livermore National Laboratory researchers, we condition video diffusion models on polishing kinematics so generated video responds to changes in process settings. Our early work appeared at the <a href="/publications.html#cvpr-polishing">CVPR VISION workshop</a> and developed the method further in a <a href="/publications.html#neurips-polishing">NeurIPS Use-Inspired paper</a>.</p></div>
-  <figure class="research-figure">
-  <img src="/assets/research/polishing.webp" width="1200" height="600" loading="lazy" decoding="async" alt="Rotation speed and slip ratio condition a diffusion model that produces a sequence of polishing frames.">
-  <figcaption><span>Physics-conditioned video diffusion · Method schematic</span><a href="/publications.html#neurips-polishing">Publication details</a><a href="/assets/research/polishing.webp">View full diagram</a></figcaption>
+  <div class="research-copy"><p>With collaborators at Lawrence Livermore National Laboratory, I studied whether a video generator could respond predictably when we changed the conditions of a polishing process. We used a kinematic model to guide the motion in the generated video. Our early work appeared at the <a href="/publications.html#cvpr-polishing">CVPR VISION workshop</a>. We developed the method further in a <a href="/publications.html#neurips-polishing">NeurIPS Use-Inspired paper</a>.</p></div>
+  <figure class="research-figure paper-abstract">
+  <h3>Physics-conditioned video diffusion</h3>
+  <div class="abstract-panels">
+    <a class="paper-panel" href="/assets/research/polish-pipeline.webp"><span>From kinematics to video</span><img src="/assets/research/polish-pipeline.webp" alt="Training and inference diagrams showing how process inputs condition the video diffusion model." width="1150" height="656" loading="lazy" decoding="async"><span class="panel-zoom" aria-hidden="true">↗</span></a>
+    <a class="paper-panel" href="/assets/research/polish-validation.webp"><span>Checking the motion signal</span><img src="/assets/research/polish-validation.webp" alt="Diagnostic plots relating changes in latent video frames to motion measured in the pixels." width="1150" height="331" loading="lazy" decoding="async"><span class="panel-zoom" aria-hidden="true">↗</span></a>
+  </div>
+  <figcaption><span>Galla, Hanchate, Biener, Bhandarkar, and Bukkapatnam · NeurIPS 2026</span><a href="https://openreview.net/forum?id=rDsuTZxMP3">Source paper</a></figcaption>
 </figure>
 </div>
 <div class="research-layout">
   <div class="research-copy"><h3>Interpretable surface morphology</h3><p>For directed energy deposition (DED), we use <a href="/publications.html#ded-autoencoders">interpretable autoencoders</a> to represent measured 3D surface morphology and <a href="/publications.html#ded-porosity">multimodal sensing</a> to predict surface porosity from in-process data. We also released an <a href="/publications.html#nsf-ded-data">NSF data challenge preprint</a> on probabilistic prediction of laser-track geometry. Earlier work used <a href="/publications.html#grinding-xai">explainable vibration sensing</a> to monitor grinding quality.</p></div>
-  <figure class="research-figure">
-  <img src="/assets/research/ded.webp" width="1200" height="600" loading="lazy" decoding="async" alt="An example height map of a deposited track is encoded as latent features and decoded to reconstruct surface geometry.">
-  <figcaption><span>Disentangled multi-loss autoencoders · Method schematic</span><a href="/publications.html#ded-autoencoders">Publication details</a><a href="/assets/research/ded.webp">View full diagram</a></figcaption>
+  <figure class="research-figure paper-abstract">
+  <h3>Learning to represent metal surfaces</h3>
+  <div class="abstract-panels">
+    <a class="paper-panel" href="/assets/research/ded-architecture.webp"><span>Encoding a surface height map</span><img src="/assets/research/ded-architecture.webp" alt="Convolutional autoencoder diagram with an input surface patch, latent representation, interpretation methods, and reconstructed patch." width="1149" height="542" loading="lazy" decoding="async"><span class="panel-zoom" aria-hidden="true">↗</span></a>
+    <a class="paper-panel" href="/assets/research/ded-reconstructions.webp"><span>Reconstruction across surface features</span><img src="/assets/research/ded-reconstructions.webp" alt="Ground truth surface patches and reconstructions from different training-loss combinations." width="1080" height="909" loading="lazy" decoding="async"><span class="panel-zoom" aria-hidden="true">↗</span></a>
+  </div>
+  <figcaption><span>Hanchate, Balhara, and Bukkapatnam · Figs. 3 and 5 · © 2026 Society of Manufacturing Engineers</span><a href="https://doi.org/10.1016/j.jmapro.2026.04.027">Source paper</a></figcaption>
 </figure>
 </div>
 </section>
 <section class="page-section" id="digital-twins" aria-labelledby="digital-twins-heading">
 <h2 id="digital-twins-heading">Digital twins and multimodal data</h2>
 <div class="research-layout">
-  <div class="research-copy"><p>My digital twin research asks what measurements and validation evidence a machine-tool twin needs for a particular engineering decision. Our <a href="/publications.html#machine-tool-twins">machine-tool digital twins preprint</a> develops a purpose-dependent architecture and illustrates validation of motion and motor-current behavior. An earlier <a href="/publications.html#gcode-twins">controller study</a> examined G-code generation.</p><p><a href="/publications.html#hira-pro">HiRA-Pro</a> uses process signatures to align measurements across space and time. At AlignAI I developed FusionPro to support multimodal synchronization, alignment, and fusion. I also contributed to NSF-supported SIM-Hub and to <a href="/publications.html#open-sensor-ingestion">open-source sensor data ingestion</a> for manufacturing testbeds.</p></div>
-  <figure class="research-figure">
-  <img src="/assets/research/digital-twins.webp" width="1200" height="600" loading="lazy" decoding="async" alt="Motion and motor-current evidence connect an instrumented machine tool and a digital twin for validation.">
-  <figcaption><span>Machine-tool digital twins · Validation schematic</span><a href="/publications.html#machine-tool-twins">Publication details</a><a href="/assets/research/digital-twins.webp">View full diagram</a></figcaption>
+  <div class="research-copy"><p>A machine-tool twin built to predict axis motion needs different checks from one used to estimate motor current. I study how the intended decision should guide a twin’s design and validation. Our <a href="/publications.html#machine-tool-twins">machine-tool digital twins preprint</a> develops a purpose-dependent architecture and illustrates validation of motion and motor-current behavior. An earlier <a href="/publications.html#gcode-twins">controller study</a> examined G-code generation.</p><p><a href="/publications.html#hira-pro">HiRA-Pro</a> uses process signatures to align measurements across space and time. At AlignAI I developed FusionPro to support multimodal synchronization, alignment, and fusion. I also contributed to NSF-supported SIM-Hub and to <a href="/publications.html#open-sensor-ingestion">open-source sensor data ingestion</a> for manufacturing testbeds.</p></div>
+  <figure class="research-figure paper-abstract">
+  <h3>A digital twin that can be checked</h3>
+  <div class="abstract-panels">
+    <a class="paper-panel" href="/assets/research/twins-architecture.webp"><span>Machine-tool twin architecture</span><img src="/assets/research/twins-architecture.webp" alt="Four-part architecture linking the physical machine, measurements, virtual representations, and decisions." width="1150" height="685" loading="lazy" decoding="async"><span class="panel-zoom" aria-hidden="true">↗</span></a>
+    <a class="paper-panel" href="/assets/research/twins-validation.webp"><span>Kinematic validation</span><img src="/assets/research/twins-validation.webp" alt="Measured and model-predicted motion are compared across six CNC trajectory families." width="1150" height="452" loading="lazy" decoding="async"><span class="panel-zoom" aria-hidden="true">↗</span></a>
+  </div>
+  <figcaption><span>Hanchate, Garudkar, Queiroz, Sundar, and Bukkapatnam · Figs. 6 and 11 · SSRN preprint</span><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7243783">Source paper</a></figcaption>
 </figure>
 </div>
 </section>
@@ -86,9 +103,13 @@
 <h2 id="industrial-vision-heading">Industrial vision and deployment</h2>
 <div class="research-layout">
   <div class="research-copy"><p>Through Crider Foods’ Cannery 4.0 effort, I integrated sensing and analytics into high-speed can-seaming operations. Our <a href="/publications.html#lid-interlocks">operator-facing vision system</a> studies lid-interlock detection in a production setting, and related <a href="/publications.html#downtime">downtime prognostics research</a> connects predicted failure risk to explanatory sensor features.</p></div>
-  <figure class="research-figure">
-  <img src="/assets/research/lid-interlocks.webp" width="1200" height="600" loading="lazy" decoding="async" alt="A process camera observes a lid stack. A vision model assesses frames and an interface flags frames for an operator.">
-  <figcaption><span>Operator-facing vision AI · Method schematic</span><a href="/publications.html#lid-interlocks">Publication details</a><a href="/assets/research/lid-interlocks.webp">View full diagram</a></figcaption>
+  <figure class="research-figure paper-abstract">
+  <h3>From a camera frame to an operator warning</h3>
+  <div class="abstract-panels">
+    <a class="paper-panel" href="/assets/research/vision-workflow.webp"><span>Operator-facing vision workflow</span><img src="/assets/research/vision-workflow.webp" alt="Diagram linking image acquisition and classification to temporal verification and operator feedback." width="1150" height="414" loading="lazy" decoding="async"><span class="panel-zoom" aria-hidden="true">↗</span></a>
+    <a class="paper-panel" href="/assets/research/vision-display.webp"><span>What operators see</span><img src="/assets/research/vision-display.webp" alt="Three camera frames illustrating green, yellow, and red operator warnings for increasingly clear signs of a lid interlock." width="1150" height="289" loading="lazy" decoding="async"><span class="panel-zoom" aria-hidden="true">↗</span></a>
+  </div>
+  <figcaption><span>Hanchate, Lane, and Bukkapatnam · Figs. 3 and 4 · © 2026 The Author(s) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span><a href="https://doi.org/10.1088/3049-4761/aec95f">Source paper</a></figcaption>
 </figure>
 </div>
 </section>
@@ -99,6 +120,7 @@
       <p>Abhishek “Abhi” Hanchate · College Station, Texas</p>
       <div class="footer-controls">
         <button type="button" class="ambient-button" data-ambient-toggle hidden>Pause background color</button>
+        <a href="/visitors.html">Visitors</a>
         <a href="mailto:abhishek.hanchate@tamu.edu">Email Abhi</a>
       </div>
     </div>
