@@ -15,7 +15,7 @@ Check the Pages deployment after merging, then open the live page and the CV dow
 
 ## Design assets
 
-- The site serves [Geist](assets/fonts/OFL.txt) and [Cinzel](assets/fonts/Cinzel-OFL.txt) locally under the SIL Open Font License. The Bohemian margins and scribe cat are original illustrations for the site.
+- The site serves [Geist](assets/fonts/OFL.txt) and [Cinzel](assets/fonts/Cinzel-OFL.txt) locally under the SIL Open Font License. The Bohemian margins and medieval cat illustrations are original artwork for the site.
 - The homepage and Research use figures from the research manuscripts. The cybersecurity panels are figures 1 and 8 from the CIRP STC-O keynote draft.
 - Organization marks identify affiliations. The University, NTU, COEP, and SME marks come from their respective websites. The original site supplied the TEES, Crider Foods, American Airlines, MIT, and LinkedIn artwork. The other profile marks come from [Simple Icons](https://simpleicons.org/). The Athletics and INFORMS marks come from Wikimedia Commons.
 - `assets/theme-init.js` applies the saved theme before the page renders. `assets/site.js` handles the theme controls, research navigation, and publication search.
