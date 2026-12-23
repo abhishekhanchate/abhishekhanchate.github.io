@@ -15,9 +15,9 @@
   <meta name="twitter:card" content="summary">
   <meta name="theme-color" content="#fbf8fe">
   <script src="/assets/theme-init.js?v=20261222d"></script>
-  <link rel="stylesheet" href="/assets/css/custom.css?v=20261222d">
+  <link rel="stylesheet" href="/assets/css/custom.css?v=20261223a">
   <script defer src="/assets/site.js?v=20261222e"></script>
-  <script defer src="/assets/network.js?v=20261222d"></script>
+  <script defer src="/assets/network.js?v=20261223a"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -40,7 +40,7 @@
   </header>
   <main id="main" class="page wrap">
 <header class="page-intro">
-  <h1>Side quests</h1>
+  <h1 class="manuscript-title with-scribe">Side quests</h1>
   <p class="lead">The people behind the papers, the academic lineage behind my work, and a little of what I enjoy after hours.</p>
   <nav class="jump-links" aria-label="On this page">
     <a href="#collaborators">Collaborator map</a>
@@ -49,24 +49,26 @@
   </nav>
 </header>
 <section class="page-section wide-section" id="collaborators" aria-labelledby="collaborators-heading">
-  <h2 id="collaborators-heading">Collaborator map</h2>
-  <p>Explore 51 collaborators from my listed papers, talks, and CV projects. Search by name or institution, or choose a research area to see shared work.</p>
+  <h2 id="collaborators-heading" class="manuscript-heading">Collaborator map</h2>
+  <p>This map brings together 51 collaborators from my papers, talks, and CV projects. Choose a research area to highlight its collaborators, or search by name or affiliation.</p>
   <div class="network-explorer" data-network hidden>
-    <div class="network-query"><label for="collaborator-search">Find a collaborator<input type="search" id="collaborator-search" placeholder="Name or affiliation"></label><p data-network-count role="status"></p></div><div class="network-controls" role="group" aria-label="Research areas"><button type="button" data-topic="all" aria-pressed="true">All areas</button><button type="button" data-topic="cyber" aria-pressed="false">Cybersecurity and controls</button> <button type="button" data-topic="video" aria-pressed="false">Video diffusion</button> <button type="button" data-topic="materials" aria-pressed="false">Metal additive manufacturing</button> <button type="button" data-topic="twins" aria-pressed="false">Digital twins and sensing</button> <button type="button" data-topic="deployment" aria-pressed="false">Industrial AI and production</button></div>
-    <div class="network-layout">
-      <div class="graph-frame">
+    <div class="network-query"><label for="collaborator-search">Find a collaborator<input type="search" id="collaborator-search" placeholder="Name or affiliation"></label><p data-network-count role="status"></p></div>
+    <div class="network-controls" role="group" aria-label="Research areas"><button type="button" data-topic="all" aria-pressed="true">All areas</button><button type="button" data-topic="cyber" aria-pressed="false">Cybersecurity and controls</button> <button type="button" data-topic="video" aria-pressed="false">Video diffusion</button> <button type="button" data-topic="materials" aria-pressed="false">Metal additive manufacturing</button> <button type="button" data-topic="twins" aria-pressed="false">Digital twins and sensing</button> <button type="button" data-topic="deployment" aria-pressed="false">Industrial AI and production</button></div>
+    <div class="graph-frame">
+      <div class="graph-toolbar">
+        <p>Closer to the center means more work together. <a href="#shared-work">Selected collaborator <span aria-hidden="true">↓</span></a></p>
         <div class="zoom-controls" role="group" aria-label="Graph zoom">
           <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
           <button type="button" data-zoom="reset" aria-label="Reset zoom">100%</button>
           <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
         </div>
-        <div class="graph-stage" role="group" aria-label="Coauthor network"></div>
       </div>
-      <aside class="network-result" aria-live="polite"></aside>
+      <div class="graph-scroll" tabindex="0" role="region" aria-label="Scrollable collaborator map">
+        <div class="graph-stage" role="group" aria-label="All collaborators"></div>
+      </div>
+      <p class="graph-swipe">Scroll to explore the full map.</p>
     </div>
-    <div class="network-pagination" aria-label="Browse collaborators">
-      <button type="button" data-network-previous>Previous</button><span data-network-page></span><button type="button" data-network-next>Next</button>
-    </div>
+    <aside id="shared-work" class="network-result" tabindex="-1" aria-live="polite" aria-label="Selected collaborator"></aside>
   </div>
   <details class="directory">
     <summary>Browse the full collaborator directory</summary>
@@ -127,48 +129,54 @@
   </details>
 </section>
 <section class="page-section wide-section" id="academic-tree" aria-labelledby="academic-tree-heading">
-  <h2 id="academic-tree-heading">Academic tree</h2>
+  <h2 id="academic-tree-heading" class="manuscript-heading">Academic tree</h2>
   <p>My doctoral lineage through Satish Bukkapatnam, with lab colleagues and alumni from the same research group.</p>
-  <figure class="academic-tree">
-    <div class="tree-upstream">
-      <a class="tree-node" href="https://www.mathgenealogy.org/id.php?id=112048"><strong>Rangasami L. Kashyap and Colin L. Moodie</strong><span>Soundar Kumara’s doctoral advisors · Purdue</span></a>
-      <a class="tree-node" href="https://academictree-staging.thetransmitter.org/etree/peopleinfo.php?pid=480321"><strong>Magdy F. Iskander</strong><span>Akhlesh Lakhtakia’s doctoral advisor · University of Utah</span></a>
+  <figure class="academic-tree" aria-label="Doctoral lineage and lab branches">
+    <div class="tree-ancestors" role="group" aria-label="Doctoral advisors of Satish Bukkapatnam">
+      <div class="tree-ancestor" role="group" aria-label="Soundar Kumara and his doctoral advisors">
+        <div class="tree-parents tree-parents-pair">
+          <a class="tree-node" href="https://www.mathgenealogy.org/id.php?id=112048"><strong>Rangasami L. Kashyap</strong><span>Purdue University</span></a>
+          <a class="tree-node" href="https://www.mathgenealogy.org/id.php?id=112048"><strong>Colin L. Moodie</strong><span>Purdue University</span></a>
+        </div>
+        <a class="tree-node" href="https://ist.psu.edu/directory/u1o"><strong>Soundar R. T. Kumara</strong><span>Penn State</span></a>
+      </div>
+      <div class="tree-ancestor" role="group" aria-label="Akhlesh Lakhtakia and his doctoral advisor">
+        <div class="tree-parents">
+          <a class="tree-node" href="https://academictree-staging.thetransmitter.org/etree/peopleinfo.php?pid=480321"><strong>Magdy F. Iskander</strong><span>University of Utah</span></a>
+        </div>
+        <a class="tree-node" href="https://sites.esm.psu.edu/~axl4/lakhtakia/"><strong>Akhlesh Lakhtakia</strong><span>Penn State</span></a>
+      </div>
     </div>
-    <div class="tree-mentors">
-      <a class="tree-node" href="https://ist.psu.edu/directory/u1o"><strong>Soundar R. T. Kumara</strong><span>Ph.D. co-advisor · Penn State</span></a>
-      <a class="tree-node" href="https://sites.esm.psu.edu/~axl4/lakhtakia/"><strong>Akhlesh Lakhtakia</strong><span>Ph.D. co-advisor · Penn State</span></a>
+    <a class="tree-node tree-advisor" href="https://engineering.tamu.edu/industrial/profiles/bukkapatnam-satish.html"><strong>Satish T. S. Bukkapatnam</strong><span>Texas A&amp;M University</span></a>
+    <div class="tree-branches">
+      <div class="tree-branch">
+        <h3>Doctoral branch</h3>
+        <ul class="tree-leaves">
+          <li><div class="tree-node tree-self"><strong>Abhishek “Abhi” Hanchate</strong><span>Texas A&amp;M · Ph.D. candidate</span></div></li>
+          <li><a class="tree-node" href="https://sites.google.com/tamu.edu/shashankgalla/"><strong>Shashank Galla</strong><span>Texas A&amp;M · doctoral researcher</span></a></li>
+          <li><a class="tree-node" href="https://search.asu.edu/profile/3705665"><strong>Ashif S. Iquebal</strong><span>Arizona State University</span></a></li>
+          <li><a class="tree-node" href="https://yuhao-zhong.com/"><strong>Yuhao Zhong</strong><span>Virginia Tech</span></a></li>
+          <li><a class="tree-node" href="https://scholars.library.tamu.edu/vivo/display/n277d780c"><strong>Kahkashan Afrin</strong><span>Texas A&amp;M · doctoral record</span></a></li>
+          <li><a class="tree-node" href="https://www.ornl.gov/staff-profile/akash-jag-prasad"><strong>Akash Tiwari Jag Prasad</strong><span>Oak Ridge National Laboratory</span></a></li>
+          <li><a class="tree-node" href="https://www.researchgate.net/profile/Adithyaa-Karthikeyan"><strong>Adithyaa Karthikeyan</strong><span>Micron Technology</span></a></li>
+          <li><a class="tree-node" href="https://www.binghamton.edu/apps/directory/person/profile/zimowang"><strong>Zimo Wang</strong><span>Binghamton University</span></a></li>
+        </ul>
+      </div>
+      <div class="tree-branch tree-branch-lab">
+        <h3>Lab branch</h3>
+        <ul class="tree-leaves">
+          <li><a class="tree-node" href="https://oaktrust.library.tamu.edu/items/6264ff38-f582-4eb6-b10b-d29c1b3fc5af"><strong>Vaishnavi Garudkar</strong><span>Manufacturing cybersecurity and digital twins</span></a></li>
+          <li><a class="tree-node" href="https://www.researchgate.net/profile/Himanshu-Balhara"><strong>Himanshu Balhara</strong><span>Metal additive manufacturing</span></a></li>
+          <li><a class="tree-node" href="https://ugr.tamu.edu.prod.sites-marcom.cloud.tamu.edu/programs/ambassadors/current/sundar-pranav.html"><strong>Pranav Sundar</strong><span>Machine-tool digital twins</span></a></li>
+          <li><a class="tree-node" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7243783"><strong>Alice Queiroz</strong><span>Machine-tool digital twins</span></a></li>
+        </ul>
+      </div>
     </div>
-    <div class="tree-stem">
-      <a class="tree-node" href="https://engineering.tamu.edu/industrial/profiles/bukkapatnam-satish.html"><strong>Satish T. S. Bukkapatnam</strong><span>My Ph.D. advisor · Texas A&amp;M</span></a>
-      <div class="tree-node tree-self"><strong>Abhishek “Abhi” Hanchate</strong><span>Ph.D. candidate · Texas A&amp;M</span></div>
-    </div>
-    <figcaption>Advisor relationships documented in <a href="https://sites.esm.psu.edu/~axl4/lakhtakia/CV%2827October2022%29.pdf#page=207">Akhlesh Lakhtakia’s CV</a> the <a href="https://www.mathgenealogy.org/id.php?id=112048">Mathematics Genealogy Project</a>, <a href="https://academictree-staging.thetransmitter.org/etree/peopleinfo.php?pid=480321">Academic Tree</a>, and my <a href="/about.html">academic biography</a>.</figcaption>
+    <figcaption><span>Doctoral advising</span><span>Lab affiliation</span></figcaption>
   </figure>
-  <div class="lineage-grid">
-    <article class="interest-card">
-      <h3>Lab colleagues at Texas A&amp;M</h3>
-      <ul>
-        <li><a href="https://sites.google.com/tamu.edu/shashankgalla/">Shashank Galla</a> · doctoral researcher advised by Satish Bukkapatnam</li>
-        <li><a href="https://oaktrust.library.tamu.edu/items/6264ff38-f582-4eb6-b10b-d29c1b3fc5af">Vaishnavi Garudkar</a> · manufacturing cybersecurity and digital twins</li>
-        <li><a href="https://www.researchgate.net/profile/Himanshu-Balhara">Himanshu Balhara</a> · metal additive manufacturing</li>
-        <li><a href="https://ugr.tamu.edu.prod.sites-marcom.cloud.tamu.edu/programs/ambassadors/current/sundar-pranav.html">Pranav Sundar</a> and <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7243783">Alice Queiroz</a> · machine-tool digital twins</li>
-      </ul>
-    </article>
-    <article class="interest-card">
-      <h3>Former advisees and academic appointments</h3>
-      <ul>
-        <li><a href="https://search.asu.edu/profile/3705665">Ashif S. Iquebal</a> · Arizona State University</li>
-        <li><a href="https://yuhao-zhong.com/">Yuhao Zhong</a> · Virginia Tech</li>
-        <li><a href="https://scholars.library.tamu.edu/vivo/display/n277d780c">Kahkashan Afrin</a> · doctoral dissertation listed by Texas A&amp;M Scholars</li>
-        <li><a href="https://www.ornl.gov/staff-profile/akash-jag-prasad">Akash Tiwari Jag Prasad</a> · Oak Ridge National Laboratory</li>
-        <li><a href="https://www.researchgate.net/profile/Adithyaa-Karthikeyan">Adithyaa Karthikeyan</a> · Micron Technology</li>
-        <li><a href="https://www.binghamton.edu/apps/directory/person/profile/zimowang">Zimo Wang</a> · Binghamton University</li>
-      </ul>
-    </article>
-  </div>
 </section>
 <section class="page-section wide-section" id="after-hours" aria-labelledby="after-hours-heading">
-  <h2 id="after-hours-heading">After hours</h2>
+  <h2 id="after-hours-heading" class="manuscript-heading">After hours</h2>
   <div class="interest-grid">
     <article class="interest-card">
       <span class="interest-icon" aria-hidden="true">♫</span>
@@ -180,6 +188,11 @@
       <h3>Tabletop storytelling</h3>
       <p>I enjoy Dungeons &amp; Dragons for its collaborative storytelling, improvisation, and the directions a table can take a story.</p>
     </article>
+    <article class="interest-card">
+      <span class="interest-icon" aria-hidden="true">❧</span>
+      <h3>History</h3>
+      <p>Lately I’ve been reading about the Hussite Wars and how religious reform and politics intersected in fifteenth-century Bohemia.</p>
+    </article>
   </div>
 </section>
   </main>
@@ -188,7 +201,8 @@
       <p>Abhishek “Abhi” Hanchate · College Station, Texas</p>
       <div class="footer-controls">
         <button type="button" class="ambient-button" data-ambient-toggle hidden>Pause background color</button>
-        <a class="footer-map" href="/visitors.html"><img src="https://s05.flagcounter.com/map/dHyB/size_s/txt_000000/border_CCCCCC/pageviews_0/viewers_0/flags_0/" width="400" height="205" loading="lazy" data-counter-image alt=""><span>Visitor map</span></a>
+        <a class="footer-register" href="/visitors.html"><span aria-hidden="true">✦</span> Guest register</a>
+        <img class="counter-pixel" src="https://hits.sh/abhishekhanchate.github.io/guest-register.svg?view=today-total&amp;label=Today%20%2F%20all%20time&amp;labelColor=493852&amp;color=654285" width="1" height="1" alt="" referrerpolicy="no-referrer">
         <a href="mailto:abhishek.hanchate@tamu.edu">Email Abhi</a>
       </div>
     </div>
