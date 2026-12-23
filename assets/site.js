@@ -125,3 +125,14 @@ addEventListener("pointermove", event => {
 document.body.addEventListener("pointerleave", resetAmbientPointer);
 ambientInput.addEventListener("change", resetAmbientPointer);
 ambientButton.addEventListener("click", resetAmbientPointer);
+
+const counterImage = document.querySelector("[data-counter-image]");
+if (counterImage) {
+  const showCounterFallback = () => {
+    counterImage.hidden = true;
+    const fallback = document.querySelector("[data-counter-fallback]");
+    if (fallback) fallback.hidden = false;
+  };
+  counterImage.addEventListener("error", showCounterFallback, { once: true });
+  if (counterImage.complete && !counterImage.naturalWidth) showCounterFallback();
+}
