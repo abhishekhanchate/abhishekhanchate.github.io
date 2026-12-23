@@ -1,7 +1,9 @@
 const root = document.documentElement;
 const colorPreference = matchMedia("(prefers-color-scheme: dark)");
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const themeButton = document.querySelector("[data-theme-toggle]");
 const ambientButton = document.querySelector("[data-ambient-toggle]");
+let darkWelcome;
 
 function remember(key, value) {
   try {
@@ -19,17 +21,46 @@ function updateThemeButton() {
   const dark = darkModeIsActive();
   themeButton.setAttribute("aria-pressed", String(dark));
   themeButton.querySelector(".theme-icon").textContent = dark ? "☼" : "☾";
-  document.querySelector('meta[name="theme-color"]').content = dark ? "#1e1b27" : "#fbf8fe";
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#0d101b" : "#fbf8fe";
+}
+
+function dismissDarkWelcome() {
+  darkWelcome?.remove();
+  darkWelcome = null;
+}
+
+function showDarkWelcome() {
+  if (reducedMotion.matches) return;
+
+  const overlay = document.createElement("div");
+  overlay.className = "dark-welcome";
+  overlay.setAttribute("aria-hidden", "true");
+  const message = document.createElement("p");
+  message.textContent = "Welcome to the dark side";
+  overlay.append(message);
+  const close = () => {
+    if (darkWelcome === overlay) dismissDarkWelcome();
+  };
+  overlay.addEventListener("animationend", close, { once: true });
+  overlay.addEventListener("animationcancel", close, { once: true });
+  darkWelcome = overlay;
+  document.body.append(overlay);
 }
 
 themeButton.hidden = false;
 updateThemeButton();
 colorPreference.addEventListener("change", updateThemeButton);
+reducedMotion.addEventListener("change", dismissDarkWelcome);
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") dismissDarkWelcome();
+});
 themeButton.addEventListener("click", () => {
   const mode = darkModeIsActive() ? "light" : "dark";
   root.dataset.theme = mode;
   remember("abhi-theme", mode);
   updateThemeButton();
+  dismissDarkWelcome();
+  if (mode === "dark") showDarkWelcome();
 });
 
 function updateAmbientButton() {

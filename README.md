@@ -15,9 +15,9 @@ Check the Pages deployment after merging, then open the live page and the CV dow
 
 ## Design assets
 
-- The site serves [Geist](assets/fonts/OFL.txt) and [Cinzel](assets/fonts/Cinzel-OFL.txt) locally under the SIL Open Font License. The Bohemian margins and medieval cat illustrations are original artwork for the site.
+- The site serves [Geist](assets/fonts/OFL.txt) and [Cinzel](assets/fonts/Cinzel-OFL.txt) locally under the SIL Open Font License. The Bohemian and spectral margins and both sets of cat illustrations are original artwork for the site.
 - The homepage and Research use figures from the research manuscripts. The cybersecurity panels are figures 1 and 8 from the CIRP STC-O keynote draft.
 - Organization marks identify affiliations. The University, NTU, COEP, and SME marks come from their respective websites. The original site supplied the TEES, Crider Foods, American Airlines, MIT, and LinkedIn artwork. The other profile marks come from [Simple Icons](https://simpleicons.org/). The Athletics and INFORMS marks come from Wikimedia Commons.
-- `assets/theme-init.js` applies the saved theme before the page renders. `assets/site.js` handles the theme controls, research navigation, and publication search.
+- `assets/theme-init.js` applies the saved theme before the page renders. `assets/site.js` handles the theme controls, the dark-mode welcome, research navigation, and publication search.
 - The collaborator graph reads its data from the paper lists in `side-quests.html`. Add or change a collaboration by editing those lists. The graph renders the whole directory and highlights matches by research area or search.
 - `visitors.html` displays today’s and all-time page views from Hits. The footer on other site pages requests the same counter once per page load.
